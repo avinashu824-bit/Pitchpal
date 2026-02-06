@@ -1,0 +1,7 @@
+{
+  "name": "Pitchpal",
+  "description": "Get instant feedback on your business ideas. Toggle between a high-energy Hype-Man and a ruthless Shark Tank Judge to see your vision from all angles, including budget estimates and government support schemes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
